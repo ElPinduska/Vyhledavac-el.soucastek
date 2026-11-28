@@ -1,5 +1,18 @@
 [
   {
+    "id": 1795904077765,
+    "addedAt": "2026-11-28",
+    "name": "Tlumivka SMD (čipový induktor)",
+    "type": "Pasivní induktivní součástka (tlumivka)",
+    "category": "Tlumivky",
+    "qty": 1,
+    "location": "",
+    "params": "- Indukčnost: 10 uH (značení 100)\n- Tolerance: Obvykle ±20%\n- Typické DC rezistence (DCR): Jednotky ohmů v závislosti na rozměrech\n- Max. provozní proud (Isat): Závisí na fyzickém rozměru pouzdra\n- Pouzdro: SMD (např. 1008, 1210 nebo podobné)",
+    "pinout": "Součástka nemá polaritu. Dva vývody na protilehlých stranách pouzdra.",
+    "usage": "Filtrace napájecích vedení, potlačení vysokofrekvenčního rušení, DC-DC měniče, laděné obvody.",
+    "replacements": "Jakákoliv SMD tlumivka se stejnou hodnotou indukčnosti (10uH), stejným nebo vyšším jmenovitým proudem a odpovídajícím fyzickým rozměrem."
+  },
+  {
     "id": 1795888059490,
     "addedAt": "2026-11-28",
     "name": "ATtiny13A-SSU",
