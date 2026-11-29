@@ -1,5 +1,18 @@
 [
   {
+    "id": 1795975552875,
+    "addedAt": "2026-11-29",
+    "name": "ATtiny13A",
+    "type": "8-bitový mikrokontrolér AVR s nízkou spotřebou",
+    "category": "Integrované obvody",
+    "qty": 1,
+    "location": "",
+    "params": "- Napájecí napětí: 1,8 V až 5,5 V\n- Flash paměť: 1 KB\n- SRAM: 64 B\n- EEPROM: 64 B\n- Počet I/O pinů: 6\n- Max. taktovací frekvence: 20 MHz\n- ADC: 4 kanály, 10bit\n- Pouzdro: DIP-8",
+    "pinout": "1: PB5/RESET/ADC0, 2: PB3/ADC3, 3: PB4/ADC2, 4: GND, 5: PB0/MOSI/OC0A, 6: PB1/MISO/OC0B, 7: PB2/SCK/ADC1, 8: VCC",
+    "usage": "Jednoduché řídicí systémy, časovače (např. obsluha vypínače se 3 polohami: ON/OFF/TIMER), senzory, drobné automatizační úlohy.",
+    "replacements": "ATtiny13, ATtiny25 (vyžaduje úpravu kódu), ATtiny45 (vyžaduje úpravu kódu)"
+  },
+  {
     "id": 1795904077765,
     "addedAt": "2026-11-28",
     "name": "Tlumivka SMD (čipový induktor)",
