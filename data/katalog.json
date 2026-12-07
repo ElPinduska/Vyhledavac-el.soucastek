@@ -1,5 +1,18 @@
 [
   {
+    "id": 1796646053711,
+    "addedAt": "2026-12-07",
+    "name": "S2M (Vishay / General Semiconductor)",
+    "type": "Usměrňovací křemíková dioda (Standard Recovery)",
+    "category": "Diody > Univerzální",
+    "qty": 1,
+    "location": "",
+    "params": "- Typ: Standardní usměrňovací dioda (Glass Passivated)\n- Max. závěrné napětí Ur (VRRM): 1000 V (700 V RMS)\n- Max. propustný proud If (IF(AV)): 1,5 A (Vishay při TL = 100 °C; u některých alternativních výrobců až 2 A)\n- Špičkový nárazový proud Ifsm: 50 A (půlsinus 8,3 ms)\n- Propustný úbytek napětí Uf: max. 1,15 V (při 1,5 A)\n- Závěrný proud Ir: max. 1 µA (při 25 °C a 1000 V)\n- Rychlost zotavení trr: typ. 1,5–2 µs (standardní usměrňovací)\n- Provozní teplota přechodu Tj: -55 °C až +150 °C\n- Pouzdro: DO-214AA (SMB), SMD",
+    "pinout": "2 vývody (J-vývody pouzdra SMB):\n[ Anoda (+) ] --->|--- [ Katoda (-) | proužek na těle pouzdra ]\nNa snímku je pruh označující katodu na pravé straně pouzdra.",
+    "usage": "Síťové vstupní můstkové a jednocestné usměrňovače (230 V AC), napájecí zdroje, nabíječky, AC/DC měniče, ochrana proti přepólování a blokovací dioda v obvodech s vyšším napětím.",
+    "replacements": "S2M od jiných výrobců (Taiwan Semiconductor, Diodes Inc., onsemi), S3M (3 A / 1000 V v větším pouzdře SMC), pro nižší napětí S2J (600 V) nebo S2K (800 V); v THT provedení 1N4007 (pouze do 1 A) nebo 1N5408 (3 A)."
+  },
+  {
     "id": 1796636530594,
     "addedAt": "2026-12-07",
     "name": "MCP1703",
