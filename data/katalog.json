@@ -1,5 +1,18 @@
 [
   {
+    "id": 1796633639670,
+    "addedAt": "2026-12-07",
+    "name": "MCP1825",
+    "type": "LDO regulátor napětí s nízkým úbytkem",
+    "category": "LDO,stabilizátory",
+    "qty": 5,
+    "location": "Prace , pro 3,3V",
+    "params": "- Výstupní napětí: nastavitelné (0,8 V – 5,0 V) nebo fixní (dle verze)\n- Max. vstupní napětí Vin(max): 6,0 V\n- Min. vstupní napětí Vin(min): 2,1 V (Vout + dropout)\n- Max. výstupní proud: 500 mA\n- Úbytek napětí (Dropout): 210 mV typicky při 500 mA\n- Klidový proud (Iq): 120 µA typicky\n- Pouzdro: SOT-223, TO-263, DDPAK (přesné pouzdro je vhodné ověřit fyzicky)",
+    "pinout": "SOT-223: 1: Vin, 2: GND, 3: Vout (pin 2 je propojen s chladičem/tab)",
+    "usage": "Napájení mikrokontrolérů, digitálních obvodů, bateriové aplikace s požadavkem na nízký úbytek napětí a vysoký proud",
+    "replacements": "MCP1826, LD1117, AP2112, TLV1117"
+  },
+  {
     "id": 1795975552875,
     "addedAt": "2026-11-29",
     "name": "ATtiny13A",
