@@ -1,5 +1,18 @@
 [
   {
+    "id": 1796636530594,
+    "addedAt": "2026-12-07",
+    "name": "MCP1703",
+    "type": "Nízkoúbytkový (LDO) regulátor napětí s velmi nízkým klidovým proudem",
+    "category": "LDO,stabilizátory",
+    "qty": 5,
+    "location": "Prace , pro 3,3V",
+    "params": "- Výstupní napětí: 1,2 V až 5,0 V (dle konkrétní verze suffixu)\n- Max. vstupní napětí Vin(max): 16 V\n- Min. vstupní napětí Vin(min): Vout + 0,65 V (při max. proudu)\n- Max. výstupní proud: 250 mA\n- Úbytek napětí (Dropout): typicky 650 mV při 250 mA\n- Klidový proud (Iq): 2 µA (typický)\n- Pouzdro: SOT-23, SOT-89, TO-92 (přesné pouzdro je nutné ověřit fyzicky)",
+    "pinout": "SOT-23: 1=GND, 2=Vout, 3=Vin; TO-92: 1=Vin, 2=GND, 3=Vout",
+    "usage": "Napájení bateriových zařízení, mikroprocesorů, senzorů s nízkou spotřebou a systémů vyžadujících dlouhou životnost z baterie.",
+    "replacements": "MCP1700, HT73xx, XC6206 (nutno kontrolovat pinout a parametry)"
+  },
+  {
     "id": 1796633639670,
     "addedAt": "2026-12-07",
     "name": "MCP1825",
