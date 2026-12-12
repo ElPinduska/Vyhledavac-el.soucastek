@@ -1,5 +1,18 @@
 [
   {
+    "id": 1797090988408,
+    "addedAt": "2026-12-12",
+    "name": "MCP1703T-3302E",
+    "type": "Lineární regulátor napětí (LDO) s nízkým klidovým proudem",
+    "category": "LDO,stabilizátory",
+    "qty": 5,
+    "location": "Prace",
+    "params": "- Výstupní napětí: 3,3 V\n- Max. vstupní napětí Vin(max): 16 V (absolutní maximum)\n- Min. vstupní napětí Vin(min): 3,65 V (při max. proudu)\n- Max. výstupní proud: 250 mA\n- Úbytek napětí (Dropout): 0,35 V (při 250 mA)\n- Klidový proud (Iq): 2 µA\n- Pouzdro: SOT-23, SOT-89 (ověřte fyzicky)",
+    "pinout": "SOT-23: 1=VIN, 2=GND, 3=VOUT. SOT-89: 1=GND, 2=VIN, 3=VOUT.",
+    "usage": "Napájení mikrokontrolérů (ESP32, Arduino) v bateriových zařízeních, senzory s nízkou spotřebou, regulace napětí v přenosné elektronice.",
+    "replacements": "MCP1700, HT7333-1, XC6206P332MR"
+  },
+  {
     "id": 1797090413850,
     "addedAt": "2026-12-12",
     "name": "MCP1700T (označení CSy9 odpovídá variantě 3.3V)",
