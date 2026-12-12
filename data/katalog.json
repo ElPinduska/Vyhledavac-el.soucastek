@@ -1,5 +1,18 @@
 [
   {
+    "id": 1797088730820,
+    "addedAt": "2026-12-12",
+    "name": "Si2302 (označení HU6Q)",
+    "type": "Unipolární tranzistor (MOSFET) – N-kanál",
+    "category": "Tranzistory > Unipolární (MOSFET) > N-kanál",
+    "qty": 10,
+    "location": "Prace",
+    "params": "- Max. napětí Vds a proud Id: 20 V / 2.8 A\n- Prahové napětí Vgs(th): 0.6 V až 1.2 V\n- Napětí pro plné otevření (Vgs pro RDS(on)): 2.5 V (Logic-Level)\n- Max. napětí na Gate Vgs(max): ±8 V\n- Odpor RDS(on) a náboj Qg: 0.052 Ohm @ 2.5V / 3.3 nC typ.\n- Pouzdro: SOT-23",
+    "pinout": "1: Gate (G), 2: Source (S), 3: Drain (D) (při pohledu na pouzdro se 3 vývody)",
+    "usage": "Spínání zátěže v nízkonapěťových obvodech, řízení LED, DC-DC měniče, bateriové aplikace s nízkým napětím.",
+    "replacements": "AO3400, Si2300, Si2304, IRLML2502"
+  },
+  {
     "id": 1796646053711,
     "addedAt": "2026-12-07",
     "name": "S2M (Vishay / General Semiconductor)",
