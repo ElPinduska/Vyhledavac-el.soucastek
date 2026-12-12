@@ -13,19 +13,6 @@
     "replacements": "MCP1703, XC6206, HT7333"
   },
   {
-    "id": 1797089836214,
-    "addedAt": "2026-12-12",
-    "name": "CST3171 / CST3171-A (označení CSy9)",
-    "type": "Unipolární tranzistor (MOSFET) – P-kanál",
-    "category": "Tranzistory > Unipolární (MOSFET) > P-kanál",
-    "qty": 5,
-    "location": "Prace",
-    "params": "- Max. napětí Vds: -20 V\n- Max. proud Id: -3.5 A až -4 A (dle podmínek chlazení)\n- Prahové napětí Vgs(th): -0.4 V až -1.0 V\n- Napětí pro plné otevření (Vgs): -2.5 V až -4.5 V (Logic-Level)\n- Max. napětí na Gate Vgs(max): ±8 V až ±12 V\n- Odpor RDS(on): cca 50-70 mOhm při Vgs = -4.5 V\n- Pouzdro: SOT-23",
-    "pinout": "SOT-23 (při pohledu zepředu, piny dolů): 1: Gate, 2: Source, 3: Drain",
-    "usage": "Spínání zátěže v nízkonapěťových obvodech, správa napájení, mobilní elektronika",
-    "replacements": "AO3401, Si2301, DMP2104K"
-  },
-  {
     "id": 1797089301611,
     "addedAt": "2026-12-12",
     "name": "RT9193-33GB",
