@@ -1,5 +1,18 @@
 [
   {
+    "id": 1797090413850,
+    "addedAt": "2026-12-12",
+    "name": "MCP1700T (označení CSy9 odpovídá variantě 3.3V)",
+    "type": "LDO regulátor napětí s nízkým klidovým proudem",
+    "category": "LDO,stabilizátory",
+    "qty": 10,
+    "location": "Prace",
+    "params": "- Výstupní napětí: 3.3 V\n- Max. vstupní napětí Vin(max): 6.0 V\n- Min. vstupní napětí Vin(min): 3.478 V (Vout + dropout)\n- Max. výstupní proud: 250 mA\n- Úbytek napětí (Dropout): 178 mV při 250 mA\n- Klidový proud (Iq): 1.6 µA\n- Pouzdro: SOT-23 (běžná varianta, nutno ověřit fyzicky)",
+    "pinout": "SOT-23: Pin 1: GND, Pin 2: VOUT, Pin 3: VIN",
+    "usage": "Napájení bateriových zařízení, mikrokontrolérů a nízkoenergetických systémů díky extrémně nízkému klidovému proudu.",
+    "replacements": "MCP1703, XC6206, HT7333"
+  },
+  {
     "id": 1797089836214,
     "addedAt": "2026-12-12",
     "name": "CST3171 / CST3171-A (označení CSy9)",
