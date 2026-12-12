@@ -1,5 +1,18 @@
 [
   {
+    "id": 1797089301611,
+    "addedAt": "2026-12-12",
+    "name": "RT9193-33GB",
+    "type": "LDO stabilizátor napětí",
+    "category": "LDO,stabilizátory",
+    "qty": 10,
+    "location": "Prace",
+    "params": "- Výstupní napětí: 3,3 V\n- Max. vstupní napětí Vin(max): 5,5 V\n- Min. vstupní napětí Vin(min): cca 3,5 V (Vout + dropout)\n- Max. výstupní proud: 300 mA\n- Úbytek napětí (Dropout): 220 mV při 300 mA\n- Klidový proud (Iq): 90 µA\n- Pouzdro: SOT-23-5",
+    "pinout": "1: VIN, 2: GND, 3: EN, 4: NC (nebo Bypass), 5: VOUT",
+    "usage": "Napájení mikrokontrolérů, senzorů a přenosné elektroniky vyžadující nízký šum a nízký úbytek napětí",
+    "replacements": "MCP1700-3302E, AP2112K-3.3, XC6206P332MR"
+  },
+  {
     "id": 1797088730820,
     "addedAt": "2026-12-12",
     "name": "Si2302 (označení HU6Q)",
